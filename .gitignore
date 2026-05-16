@@ -1,0 +1,22 @@
+﻿# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Kotlin / Java
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives / generated
+*.zip
+*.apk
+*.aab
